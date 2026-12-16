@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2e7e2234-477c-4323-8ef0-b15d8ed22dbb",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 24.99,
+    "inStock": true,
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "07452928-4e0d-4b54-a622-625a28f68c55",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.5,
+    "inStock": false,
+    "createdAt": "2026-12-10T09:05:00.000Z",
+    "updatedAt": "2026-12-11T14:20:00.000Z"
+  },
+  {
+    "id": "e18b618b-6087-4771-945a-daa36d5aeed7",
+    "name": "Ceramic Coffee Mug",
+    "category": "Kitchen",
+    "price": 8,
+    "inStock": true,
+    "createdAt": "2026-12-10T10:15:00.000Z",
+    "updatedAt": "2026-12-10T10:15:00.000Z"
+  },
+  {
+    "id": "49525395-8129-46f6-900d-5a877fad1c34",
+    "name": "Clean Code",
+    "category": "Books",
+    "price": 32.4,
+    "inStock": true,
+    "createdAt": "2026-12-11T08:30:00.000Z",
+    "updatedAt": "2026-12-11T08:30:00.000Z"
+  },
+  {
+    "id": "c2b25796-cf2e-4e41-bc55-66b7b1922ab4",
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 19.99,
+    "inStock": false,
+    "createdAt": "2026-12-12T12:00:00.000Z",
+    "updatedAt": "2026-12-12T12:00:00.000Z"
+  },
+  {
+    "id": "c48e6dca-6f73-4664-9193-4a7d1d3bc605",
+    "name": "Free Sticker Pack",
+    "category": "Accessories",
+    "price": 0,
+    "inStock": true,
+    "createdAt": "2026-12-13T16:45:00.000Z",
+    "updatedAt": "2026-12-13T16:45:00.000Z"
+  }
+]
